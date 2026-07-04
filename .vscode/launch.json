@@ -1,0 +1,69 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": ".NET Core Launch (console)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/bin/Debug/<target-framework>/<project-name.dll>",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "stopAtEntry": false,
+      "console": "internalConsole"
+    },
+    {
+      "name": ".NET Core Attach",
+      "type": "coreclr",
+      "request": "attach"
+    },
+    {
+      "type": "java",
+      "name": "variablettype",
+      "request": "launch",
+      "mainClass": "JAVA.variable.variablettype",
+      "projectName": "BACKEND DEVELOPER_e709a948"
+    },
+    {
+      "type": "java",
+      "name": "variablettype",
+      "request": "launch",
+      "mainClass": "JAVA.VARIABLETYPE.variablettype",
+      "projectName": "BACKEND DEVELOPER_e709a948"
+    },
+    {
+      "type": "java",
+      "name": "variabletype",
+      "request": "launch",
+      "mainClass": "variabletype",
+      "projectName": "BACKEND DEVELOPER_e709a948"
+    },
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": true,
+      "cwd": "c:/Users/ganes/OneDrive/Documents/BACKEND DEVELOPER/C++/main",
+      "program": "c:/Users/ganes/OneDrive/Documents/BACKEND DEVELOPER/C++/main/build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    },
+    {
+      "name": "Attach to Node Functions",
+      "type": "node",
+      "request": "attach",
+      "restart": true,
+      "port": 9229,
+      "preLaunchTask": "func: host start"
+    }
+  ]
+}
